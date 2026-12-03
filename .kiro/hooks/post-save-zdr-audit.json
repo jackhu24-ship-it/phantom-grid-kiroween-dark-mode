@@ -1,0 +1,12 @@
+{
+  "name": "post-save-zdr-and-disclosure-audit",
+  "trigger": "on_file_save",
+  "targets": ["core/**/*.py", "docs/index.html", "README.md"],
+  "checks": [
+    "verify_no_hardcoded_secrets",
+    "verify_50gb_vram_fuse_constant_present",
+    "verify_2pass_zdr_overwrite_sequence",
+    "verify_zero_cjk_in_public_submission_assets"
+  ],
+  "on_failure": "block_and_report"
+}

@@ -36,11 +36,30 @@
 
 ---
 
+## 🌐 Live Functional Application & Judge Testing Guide (No Login Required)
+
+- **Live Web Application (GitHub Pages)**: **[https://jackhu24-ship-it.github.io/phantom-grid-kiroween-dark-mode/](https://jackhu24-ship-it.github.io/phantom-grid-kiroween-dark-mode/)**
+- **Login Credentials**: **None required** (public zero-login interactive console).
+- **30-Second Judge Verification Steps**:
+  1. Open the Live Web Application link above in any browser.
+  2. Click **Run Live Benchmark** in `[Q1]` to execute real in-browser `Float32Array` RMSNorm throughput & drift verification.
+  3. Drag the spike slider in `[Q2]` (e.g., `28 rad/s`) and click **Inject Chaos Spike** to observe real-time `1.35x` kinematic damping clamping `<= 12.5 rad/s`.
+  4. Click **Test 52.4 GB Overload** in `[Q3]` to trigger the `50.0 GB` ASIL-D VRAM circuit breaker (`E-STOP`), then click **Reset Safe**.
+  5. Click **Execute Live 2-Pass Wipe (0xAA -> 0x00)** in `[Q4]` to verify `0` non-zero bytes (`0.000000 MB` residue) and live WebCrypto `SHA-256` WORM receipt signing.
+- **Local CLI / FastAPI Option**: `pip install -r requirements.txt && python -m pytest tests/test_kiroween_closure.py -v && python app.py` (`http://localhost:8080`).
+
+## 📋 Pre-Existing Code Disclosure (Kiroween 2026 Compliance)
+
+To ensure full transparency with Kiroween 2026's **"New Projects Only"** rule, see [`PRE_EXISTING_CODE_DISCLOSURE.md`](./PRE_EXISTING_CODE_DISCLOSURE.md):
+- **Pre-Existing Foundation (`2026-10-21`, commit `94cef74`)**: Reusable PHANToM Grid base utilities (`core/*`, `tests/test_kiroween_closure.py`, and initial static FastAPI scaffold `app.py`).
+- **New Work Built During Kiroween 2026 (`2026-10-30 – 2026-12-03`)**: Full AWS Kiro IDE workflow (`/.kiro/specs/`, `/.kiro/hooks/`, `/.kiro/steering/`), YouTube 1440P Demo (`https://youtu.be/Ar80GwqyEkA`), and the zero-login **Interactive Dark Night Titan Live Web Console (`docs/index.html`)** deployed on GitHub Pages.
+
+---
+
 ## 📺 1440P Demonstration Video & Pitch Deck
 - **YouTube Live Demo (Broadcast Tier)**: [Watch on YouTube (`https://youtu.be/Ar80GwqyEkA`)](https://youtu.be/Ar80GwqyEkA)
-- **Local Master Video**: `05_DemoVideo_1440P/PHANTOM_GRID_Kiroween_Demo_1080P.mp4`
-- **10-Slide Landscape Pitch Deck (PDF)**: [`04_Slides_PDF/Kiroween_PitchDeck.pdf`](04_Slides_PDF/Kiroween_PitchDeck.pdf)
-- **Interactive Live App**: `http://localhost:8080` (`python app.py`)
+- **Live Interactive App (No Login)**: [https://jackhu24-ship-it.github.io/phantom-grid-kiroween-dark-mode/](https://jackhu24-ship-it.github.io/phantom-grid-kiroween-dark-mode/)
+- **Local FastAPI Server**: `http://localhost:8080` (`python app.py`)
 
 ---
 
